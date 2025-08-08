@@ -1,0 +1,81 @@
+body {
+  background-color: #0a0a0a;
+  font-family: Arial, sans-serif;
+  color: gold;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gold;
+  margin-top: 40px;
+}
+
+h1 {
+  text-align: center;
+  color: #ffd700;
+}
+
+.tagline {
+  text-align: center;
+  color: #4682b4;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 10px;
+  color: #fff;
+}
+
+input, select {
+  padding: 10px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: #333;
+  color: gold;
+}
+
+.note {
+  margin-top: 15px;
+  font-size: 0.9em;
+  color: #87cefa;
+}
+
+.submit-btn {
+  background-color: #00008b;
+  color: gold;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.submit-btn:hover {
+  background-color: #1e90ff;
+}
+
+.messenger-btn {
+  background-color: #00008b;
+  color: gold;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.messenger-btn:hover {
+  background-color: #1e90ff;
+}
